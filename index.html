@@ -26,17 +26,41 @@
 
 /* Portfolio transparency: changelog + professional bio */
 .portfolio-panel{margin-top:22px;scroll-margin-top:24px}.portfolio-panel>.content{padding:28px}.portfolio-panel h3{font-size:22px;margin:5px 0 12px}.portfolio-panel p{line-height:1.65;color:#4e6078;font-size:13px}.portfolio-eyebrow{font-size:11px;font-weight:800;color:#5976a6;letter-spacing:2px}.release-entry{border-top:1px solid #e6ecf5;padding:18px 0 12px}.release-entry h4{margin:8px 0;font-size:15px;color:#16233b}.release-entry p{margin:6px 0}.release-label{display:flex;align-items:center;gap:10px;font-weight:700;font-size:12px;color:#64748b;flex-wrap:wrap}.release-pill{border-radius:7px;background:#e8ecff;color:#3e56bd;padding:5px 9px}.subheading{font-size:17px;margin:24px 0 10px;color:#1a2944}.tech-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tech-grid>div{border:1px solid #e5eaf3;border-radius:12px;background:#f9fbfe;padding:13px;display:flex;flex-direction:column;gap:5px}.tech-grid b{font-size:13px;color:#1c2c46}.tech-grid span{font-size:12px;color:#64758e;line-height:1.4}.portfolio-panel .portfolio-note{margin-top:18px;font-size:12px;background:#f1f5fa;border-radius:10px;padding:14px;color:#53647c}.about-role{font-weight:700!important;color:#5268a9!important;font-size:14px!important}.about-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px 0}.about-metrics>div{border-radius:13px;border:1px solid #dfe7f1;background:#f7f9fc;padding:18px;display:flex;flex-direction:column;gap:6px}.about-metrics strong{font-size:25px;color:#16243d}.about-metrics span{font-size:12px;line-height:1.5;color:#65748b}.about-actions{margin-top:20px}.about-link{display:inline-flex!important;align-items:center;text-decoration:none!important}.portfolio-panel:focus{outline:2px solid #8098f8;outline-offset:3px}@media(max-width:650px){.portfolio-panel>.content{padding:20px}.tech-grid,.about-metrics{grid-template-columns:1fr}}
+
+/* V3.3: purposeful third-party integrations and reference library */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.v33-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin-top:17px}
+.v33-card{background:#f9fbff;border:1px solid #dfe7f4;border-radius:13px;padding:18px;min-width:0}
+.v33-card h4{margin:0 0 8px;color:#1b2b49;font-size:16px}
+.v33-card p{margin:5px 0 11px;color:#60718a;font-size:12px;line-height:1.6}
+.v33-meta{font-size:11px;color:#7686a0;margin-top:10px}
+.v33-list{list-style:none;margin:14px 0;padding:0}
+.v33-list li{border-bottom:1px solid #e6ebf4;padding:11px 0;overflow-wrap:anywhere}
+.v33-list li:last-child{border:0}
+.v33-list strong{display:block;font-size:12px;color:#233651}
+.v33-list small{display:block;margin-top:3px;color:#697c97}
+.v33-list a{color:#305bb1}
+.v33-error{color:#a12e45!important}
+.v33-form{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.v33-form select{flex:1;min-width:160px;padding:10px;border:1px solid #d9e1ed;border-radius:8px;background:white}
+.v33-weather{font-size:29px;font-weight:800;color:#213957;margin:14px 0 3px}
+.v33-weather-detail{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:#526b87}
+.v33-resource{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.v33-resource a{color:#315bb2;font-weight:700;text-decoration:none}
+.v33-resource a:hover{text-decoration:underline}
+.v33-note{background:#eef5ff;border:1px solid #d6e4f8;border-radius:11px;padding:13px;color:#425a79;font-size:12px;margin-top:15px}
+@media(max-width:780px){.v33-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <div class="shell">
   <aside class="sidebar" id="sidebar">
     <div class="brand"><div class="brand-mark">◈</div><div>signal<small>PRODUCT STUDIO</small></div></div>
-    <div><div class="nav-label">WORKSPACE</div><button class="nav-item active" id="navDashboard"><span class="nav-icon">▦</span> Overview</button><button class="nav-item" id="navBacklog"><span class="nav-icon">☷</span> Feature backlog</button><button class="nav-item" id="navMethod"><span class="nav-icon">◉</span> RICE methodology</button><button class="nav-item" id="navCase"><span class="nav-icon">✧</span> Portfolio case study</button><button class="nav-item" id="navChanges"><span class="nav-icon">↺</span> What’s new</button><button class="nav-item" id="navAbout"><span class="nav-icon">♙</span> About the builder</button></div>
+    <div><div class="nav-label">WORKSPACE</div><button class="nav-item active" id="navDashboard"><span class="nav-icon">▦</span> Overview</button><button class="nav-item" id="navBacklog"><span class="nav-icon">☷</span> Feature backlog</button><button class="nav-item" id="navMethod"><span class="nav-icon">◉</span> RICE methodology</button><button class="nav-item" id="navCase"><span class="nav-icon">✧</span> Portfolio case study</button><button class="nav-item" id="navChanges"><span class="nav-icon">↺</span> What’s new</button><button class="nav-item" id="navResources"><span class="nav-icon">▤</span> PM resources</button><button class="nav-item" id="navDemos"><span class="nav-icon">⌘</span> API demos</button><button class="nav-item" id="navAbout"><span class="nav-icon">♙</span> About the builder</button></div>
     <div class="sidebar-bottom"><strong>DEMO WORKSPACE</strong><p>All example data is fictional. Your edits are stored locally in this browser—not on a server.</p><a href="#methodology">How the scoring works →</a></div>
   </aside>
   <main class="main" id="main">
-    <div class="topline"><div style="display:flex;align-items:center;gap:12px"><button class="btn small mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button><span class="eyebrow">PRODUCT OPERATIONS / PRIORITIZATION</span></div><div class="top-meta"><span class="dot"></span> Local-first demo <span aria-hidden="true">•</span> v3.1</div></div>
+    <div class="topline"><div style="display:flex;align-items:center;gap:12px"><button class="btn small mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button><span class="eyebrow">PRODUCT OPERATIONS / PRIORITIZATION</span></div><div class="top-meta"><span class="dot"></span> Local-first demo <span aria-hidden="true">•</span> v3.3</div></div>
     <section class="hero" id="overview"><div><h1>Focus on what moves<br>the needle.</h1><p>Compare opportunities using RICE, connect them to strategic goals, and record the rationale behind every decision. Start with a fictional backlog—or add your own initiatives.</p></div><div class="actions"><button class="btn" id="importBtn" title="Import CSV with header: name,description,category,status,reach,impact,confidence,effort">↥ Import CSV</button><button class="btn" id="exportBtn">↧ Export CSV</button><a class="btn" href="https://forms.gle/AaMjRJPdhrFEbTm97" target="_blank" rel="noopener noreferrer">✉ Send feedback ↗</a><button class="btn primary" id="addBtn">＋ Add feature</button></div></section>
     <section class="rice-intro" id="riceIntro" aria-label="What is RICE?">
       <div class="rice-intro-head"><div><h2>What is RICE?</h2><p><strong>RICE</strong> is a prioritization framework for comparing product initiatives using four explicit estimates.</p></div><span class="pill-soft">Understand the score before using it</span></div>
@@ -65,6 +89,7 @@
   <div class="portfolio-eyebrow">PRODUCT EVOLUTION</div>
   <h3 id="changesTitle">What's new in Signal</h3>
   <p>Signal evolves through small, intentional releases. Each change addresses a user need or makes product decisions easier to explain. Outcomes below are goals unless explicitly marked as measured.</p>
+  <div class="release-entry"><div class="release-label"><span class="release-pill">V3.3</span><span>API integrations &amp; PM learning</span></div><h4>Real integrations with a clear product purpose</h4><p><b>Why:</b> Demonstrate how a lightweight product connects to third-party services without adding complexity to the core prioritization workflow.</p><p><b>Delivered:</b> On-demand GitHub commit activity, Open-Meteo weather demo with fixed city choices, error handling, and curated official PM resources.</p><p><b>Trade-off:</b> These demos are intentionally separate from RICE decisions and depend on public API availability.</p></div>
   <div class="release-entry"><div class="release-label"><span class="release-pill">V3.2</span><span>Portfolio transparency</span></div><h4>Product evolution &amp; About the Builder</h4><p><b>Why:</b> Make it easier for visitors to understand how Signal evolved and who built it.</p><p><b>Delivered:</b> Public changelog, technology and architecture overview, professional profile and LinkedIn link.</p><p><b>What to assess:</b> Can a reviewer quickly understand the product decisions and implementation approach?</p></div>
   <div class="release-entry"><div class="release-label"><span class="release-pill">V3.0–3.1</span><span>Strategy &amp; product measurement</span></div><h4>From scoring to defensible decisions</h4><p><b>Why:</b> A high RICE score alone does not settle investment trade-offs.</p><p><b>Delivered:</b> Strategic objectives, evidence, assumptions, risks and decision rationale; RICE overview on the homepage; consent-based Google Analytics integration.</p><p><b>Operations:</b> External UptimeRobot monitoring established. Detailed analytics and reliability results are reviewed privately; no historical performance claims are made here.</p></div>
   <div class="release-entry"><div class="release-label"><span class="release-pill">V2</span><span>Guided experience</span></div><h4>Make prioritization easier to learn</h4><p><b>Why:</b> New users need explanations before they can score initiatives consistently.</p><p><b>Delivered:</b> Rule-based RICE Coach, interactive guided scoring, explanations of assumptions and limitations, and optional feedback via Google Forms.</p></div>
@@ -79,6 +104,48 @@
    <div><b>ChatGPT</b><span>AI-assisted software prototyping and iteration</span></div><div><b>RICE Coach</b><span>Predefined guided conversation; no live AI model</span></div>
   </div>
   <p class="portfolio-note"><b>Privacy and limits:</b> User initiatives remain local to their browser. Analytics only loads after consent. A successful uptime check indicates website availability, not that every interaction works. Feedback does not automatically include user backlog data.</p>
+ </div>
+</section>
+
+<section class="panel portfolio-panel" id="resourcesPage" aria-labelledby="resourcesTitle">
+ <div class="content">
+  <div class="portfolio-eyebrow">PM RESOURCE LIBRARY</div>
+  <h3 id="resourcesTitle">Product Management references</h3>
+  <p>A curated collection of external, official learning materials to support discovery, structured prioritization, agile delivery, and product leadership. Signal is an independent portfolio tool.</p>
+  <div class="v33-grid">
+   <div class="v33-card v33-resource"><div><h4>RICE · Original framework</h4><p>Intercom's explanation of Reach, Impact, Confidence and Effort, with practical scoring examples.</p><a href="https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/" target="_blank" rel="noopener noreferrer">Read at Intercom ↗</a></div></div>
+   <div class="v33-card v33-resource"><div><h4>Product School · Resources</h4><p>Templates, education and product strategy materials for PM practitioners.</p><a href="https://productschool.com/resources" target="_blank" rel="noopener noreferrer">Explore Product School ↗</a></div></div>
+   <div class="v33-card v33-resource"><div><h4>SAFe · Scaled Agile Framework</h4><p>Reference materials on Lean-Agile practices, portfolio alignment and enterprise delivery.</p><a href="https://framework.scaledagile.com/" target="_blank" rel="noopener noreferrer">Explore SAFe ↗</a></div></div>
+   <div class="v33-card v33-resource"><div><h4>GitHub REST API documentation</h4><p>Reference for the public repository data integration shown in Signal's technical demos.</p><a href="https://docs.github.com/en/rest/commits/commits" target="_blank" rel="noopener noreferrer">API documentation ↗</a></div></div>
+  </div>
+  <p class="v33-note">External links are offered for educational purposes. Signal is not affiliated with, sponsored by, or endorsed by these organizations.</p>
+ </div>
+</section>
+<section class="panel portfolio-panel" id="apiDemosPage" aria-labelledby="apiDemosTitle">
+ <div class="content">
+  <div class="portfolio-eyebrow">TECHNICAL DEMONSTRATIONS · V3.3</div>
+  <h3 id="apiDemosTitle">Two real, read-only API integrations</h3>
+  <p>These demos retrieve live third-party JSON from your browser using JavaScript <code>fetch()</code>. They are intentionally separate from the RICE scoring experience and require no API credentials.</p>
+  <div class="v33-grid">
+   <div class="v33-card" aria-labelledby="githubDemoTitle">
+    <h4 id="githubDemoTitle">GitHub · Recent development activity</h4>
+    <p>Loads the five most recent public commits for the Signal repository. Commits show code changes, not necessarily customer-facing releases.</p>
+    <button class="btn small" id="githubRefresh" type="button">↻ Load recent commits</button>
+    <div role="status" aria-live="polite" class="v33-meta" id="githubStatus">Select “Load recent commits” to request live data.</div>
+    <ul class="v33-list" id="githubCommits"></ul>
+    <a href="https://github.com/ivanjmz0626-ProdManager/Rice_Prioritization" target="_blank" rel="noopener noreferrer">View source repository ↗</a>
+    <div class="v33-meta">Source: GitHub REST API · Public data · No token. Anonymous rate limits apply.</div>
+   </div>
+   <div class="v33-card" aria-labelledby="weatherDemoTitle">
+    <h4 id="weatherDemoTitle">Open-Meteo · Live weather</h4>
+    <p>Choose a city to retrieve current temperature, conditions and wind. This is an API learning example, not a RICE scoring input.</p>
+    <div class="v33-form"><label class="sr-only" for="weatherCity">Select city</label><select id="weatherCity"><option value="guadalajara">Guadalajara, Mexico</option><option value="mexicocity">Mexico City, Mexico</option><option value="newyork">New York, USA</option><option value="london">London, UK</option></select><button class="btn small" id="weatherRefresh" type="button">↻ Check weather</button></div>
+    <div role="status" aria-live="polite" class="v33-meta" id="weatherStatus">Select “Check weather” to request current data.</div>
+    <div id="weatherResult" hidden><div class="v33-weather" id="weatherTemp"></div><div class="v33-weather-detail"><span id="weatherCondition"></span><span id="weatherWind"></span><span id="weatherObserved"></span></div></div>
+    <div class="v33-meta">Source: <a href="https://open-meteo.com/en/docs" target="_blank" rel="noopener noreferrer">Open-Meteo API ↗</a> · Model-based current conditions · Free noncommercial usage subject to provider terms.</div>
+   </div>
+  </div>
+  <div class="v33-note"><b>Implementation &amp; limitations:</b> Both integrations fetch public information over HTTPS and display an informative error if the provider is unavailable. No private RICE backlog data is sent to either API; when you request data, the API providers receive ordinary connection information such as your IP address. Rate limits, network connectivity and provider policies may affect availability. The page uses static city coordinates and does not request visitor location.</div>
  </div>
 </section>
 <section class="panel portfolio-panel" id="aboutPage" aria-labelledby="aboutTitle">
@@ -235,9 +302,52 @@ $('coachLaunch').addEventListener('click',()=>coachPanel.classList.contains('ope
 
 
 // Portfolio pages are separate scroll targets within the existing static application.
-[['navChanges','changesPage'],['navAbout','aboutPage']].forEach(([buttonId,sectionId])=>{
+[['navChanges','changesPage'],['navAbout','aboutPage'],['navResources','resourcesPage'],['navDemos','apiDemosPage']].forEach(([buttonId,sectionId])=>{
   $(buttonId).addEventListener('click',()=>goto(sectionId));
 });
+
+
+// V3.3: Optional, read-only API demos. No secrets and no backlog data sent.
+const GITHUB_COMMITS_API='https://api.github.com/repos/ivanjmz0626-ProdManager/Rice_Prioritization/commits?per_page=5';
+const CITY_COORDS={guadalajara:{lat:20.6597,lon:-103.3496},mexicocity:{lat:19.4326,lon:-99.1332},newyork:{lat:40.7128,lon:-74.006},london:{lat:51.5072,lon:-0.1276}};
+let githubBusy=false,weatherBusy=false;
+function apiText(id,text,isError=false){$(id).textContent=text;$(id).classList.toggle('v33-error',isError)}
+function apiFailure(err){if(err&&err.name==='AbortError')return 'Request timed out. Please try again.';return err&&err.message?err.message:'Request failed. Please try again.'}
+async function getJSON(url,timeoutMs=10000){
+ const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),timeoutMs);
+ try{const response=await fetch(url,{signal:ctrl.signal,headers:{Accept:'application/json'}});
+ if(!response.ok){if(response.status===403||response.status===429)throw Error('Provider rate limit reached. Please try again later.');throw Error('Provider returned HTTP '+response.status+'.');}
+ return await response.json();}finally{clearTimeout(timer)}
+}
+async function refreshGithub(){
+ if(githubBusy)return;githubBusy=true;$('githubRefresh').disabled=true;apiText('githubStatus','Loading public GitHub commits…');$('githubCommits').replaceChildren();
+ try{const list=await getJSON(GITHUB_COMMITS_API);if(!Array.isArray(list))throw Error('Unexpected API response.');
+ if(!list.length){apiText('githubStatus','No public commits returned.');return}
+ for(const item of list){const li=document.createElement('li'),a=document.createElement('a'),title=document.createElement('strong'),info=document.createElement('small');
+ const msg=String(item?.commit?.message||'Untitled commit').split('\n')[0].slice(0,150);
+ const link=String(item?.html_url||'');if(!/^https:\/\/github\.com\//.test(link))continue;
+ a.href=link;a.target='_blank';a.rel='noopener noreferrer';title.textContent=msg;a.append(title);
+ const date=item?.commit?.committer?.date;const parsed=date?new Date(date):null;
+ info.textContent=(parsed&&!Number.isNaN(parsed.getTime())?parsed.toLocaleDateString(undefined,{year:'numeric',month:'short',day:'numeric'}):'Date unknown')+' · '+String(item?.sha||'').slice(0,7);
+ li.append(a,info);$('githubCommits').append(li)}
+ apiText('githubStatus','Live results from GitHub · '+$('githubCommits').children.length+' commit(s).');
+ }catch(err){apiText('githubStatus','Unable to load GitHub data: '+apiFailure(err),true)}finally{githubBusy=false;$('githubRefresh').disabled=false}
+}
+const WEATHER_LABELS={0:'Clear',1:'Mainly clear',2:'Partly cloudy',3:'Overcast',45:'Fog',48:'Rime fog',51:'Light drizzle',53:'Drizzle',55:'Heavy drizzle',61:'Light rain',63:'Rain',65:'Heavy rain',71:'Light snow',73:'Snow',75:'Heavy snow',80:'Rain showers',81:'Rain showers',82:'Heavy showers',95:'Thunderstorm',96:'Thunderstorm / hail',99:'Thunderstorm / hail'};
+async function refreshWeather(){
+ if(weatherBusy)return;weatherBusy=true;$('weatherRefresh').disabled=true;$('weatherResult').hidden=true;apiText('weatherStatus','Fetching current weather…');
+ try{const city=CITY_COORDS[$('weatherCity').value];if(!city)throw Error('Select a valid city.');
+ const query=new URLSearchParams({latitude:city.lat,longitude:city.lon,current:'temperature_2m,weather_code,wind_speed_10m',timezone:'auto'});
+ const data=await getJSON('https://api.open-meteo.com/v1/forecast?'+query.toString());const c=data?.current;
+ if(!c||!Number.isFinite(c.temperature_2m)||!Number.isFinite(c.wind_speed_10m))throw Error('Weather response did not include expected measurements.');
+ $('weatherTemp').textContent=c.temperature_2m.toFixed(1)+' °C';
+ $('weatherCondition').textContent=WEATHER_LABELS[c.weather_code]||'Condition code '+c.weather_code;
+ $('weatherWind').textContent='Wind '+c.wind_speed_10m+' km/h';$('weatherObserved').textContent='Model timestamp: '+String(c.time||'not supplied');
+ $('weatherResult').hidden=false;apiText('weatherStatus','Current model weather loaded.');
+ }catch(err){apiText('weatherStatus','Unable to load weather: '+apiFailure(err),true)}finally{weatherBusy=false;$('weatherRefresh').disabled=false}
+}
+$('githubRefresh').addEventListener('click',refreshGithub);
+$('weatherRefresh').addEventListener('click',refreshWeather);
 
 configureAnalytics();
 render();
